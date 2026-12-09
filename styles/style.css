@@ -121,6 +121,7 @@ ol {
   line-height: 21.6px;
   background: transparent;
   appearance: none;
+  cursor: text;
 }
 
 .search-form__textfield::placeholder {
@@ -159,12 +160,8 @@ ol {
   opacity: 1;
 }
 
-.search-form__label:hover .search-form__label-text {
+.search-form__checkbox-list .search-form__label:hover .search-form__label-text {
   text-decoration: underline;
-}
-
-.search-form__label:has(.search-form__textfield):hover .search-form__label-text {
-  text-decoration: none;
 }
 
 .content__details {
